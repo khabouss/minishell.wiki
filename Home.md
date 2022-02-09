@@ -1,0 +1,7 @@
+Welcome to the minishell wiki!From today's featured article
+LM-1 being prepared for launch
+LM-1 being prepared for launch
+Apollo 5 was the uncrewed first flight of the Apollo Lunar Module (LM), which would later carry astronauts to the lunar surface. The liftoff of the Saturn IB rocket bearing LM-1 (pictured), the first LM, from Cape Kennedy followed long delays, due in part to setbacks in development of the LM at Grumman, the manufacturer. The original rocket was taken down during the delays and replaced with the one atop which the Apollo 1 fire that killed three astronauts had taken place. LM-1 arrived at the Kennedy Space Center in June 1967; the following months were occupied in testing. After further delays, the countdown began on January 21, 1968, with launch the following day. Although due to programming problems a mission different from that originally planned was executed, the mission was successful enough that a contemplated second uncrewed mission to test the LM was cancelled, advancing NASA's plans to land an astronaut on the Moon by the end of the 1960s, with a safe return to Earth. (Full article...)
+
+Recently featured: Why Marx Was Right Jesu, meine Freude, BWV 227 2015 Africa Cup of Nations Final
+Archive By email More featured articles``# # ``
